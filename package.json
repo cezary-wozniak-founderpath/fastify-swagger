@@ -1,6 +1,6 @@
 {
-  "name": "@fastify/swagger",
-  "version": "9.6.1",
+  "name": "@cezary-wozniak-founderpath/fastify-swagger",
+  "version": "9.6.3",
   "description": "Serve Swagger/OpenAPI documentation for Fastify, supporting dynamic generation",
   "main": "index.js",
   "type": "commonjs",
@@ -14,7 +14,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/fastify/fastify-swagger.git"
+    "url": "git+https://github.com/cezary-wozniak-founderpath/fastify-swagger"
   },
   "keywords": [
     "fastify",
@@ -42,6 +42,11 @@
       "name": "Frazer Smith",
       "email": "frazer.dev@icloud.com",
       "url": "https://github.com/fdawgs"
+    },
+    {
+      "name": "Cezary Wozniak",
+      "email": "cezary@founderpath.com",
+      "url": "https://github.com/cezary-wozniak-founderpath"
     }
   ],
   "license": "MIT",
